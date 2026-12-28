@@ -299,7 +299,7 @@ Use `.env.example` templates where provided.
 
 ## 🧪 Testing
 
-The project includes backend tests covering areas such as clinical context persistence and matching, patient isolation, clinical summary behavior, document ingestion, insurance workflows, cashless claim workflows, email safety, and storage behavior.
+The project includes backend tests covering areas such as clinical context persistence and matching,patient isolation, clinical summary behavior, document ingestion, insurance workflows, cashless claim workflows, email safety, and storage behavior.
 
 Run:
 
